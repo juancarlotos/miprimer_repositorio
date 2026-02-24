@@ -14,3 +14,20 @@ Remember, it's self-paced so feel free to take a break! ☕️
 
 &copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
 
+
+## ¿Se puede buscar eventos de un calendario público y llevarlos a una tabla?
+
+Sí. Se añadió un script de ejemplo en `scripts/calendar_to_table.py` que:
+
+1. Lee un calendario público en formato `.ics`.
+2. Filtra los eventos de un día específico (`YYYY-MM-DD`).
+3. Imprime una tabla en Markdown.
+4. Opcionalmente exporta el resultado a CSV.
+
+### Uso
+
+```bash
+python3 scripts/calendar_to_table.py "https://tucalendario/publico.ics" "2026-02-24" --csv eventos.csv
+```
+
+Si no hay eventos ese día, el script lo indica en consola.
